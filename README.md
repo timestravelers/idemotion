@@ -12,7 +12,7 @@
 
 <!-- Action Badges -->
 <p>
-  <a href="http://thorikapp.my.id">
+  <a href="http://thorikapp.my.id/idemotion/">
     <img src="https://img.shields.io/badge/🚀_Coba_Aplikasi-thorikapp.my.id-d6b47a?style=for-the-badge&labelColor=121923" alt="Buka IdeMotion"/>
   </a>
   <a href="#-alur-penggunaan-9-langkah">
